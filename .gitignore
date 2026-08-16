@@ -1,0 +1,12 @@
+# 忽略 Visual Studio 的私人缓存
+.vs/
+*.user
+
+# 忽略 CMake 的编译输出目录 (千万别把几十 MB 的 exe 传上云端)
+out/
+build/
+
+# 忽略 CMake 的本地环境配置 (别人电脑的路径和你不一样)
+CMakeUserPresets.json
+CMakeCache.txt
+CMakeFiles/
